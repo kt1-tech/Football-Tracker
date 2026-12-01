@@ -59,6 +59,7 @@ let spainStats = {
   redCards: 0
 };
 
+
 console.log("Argentina statistics:", argentinaStats);
 console.log("Spain statistics:", spainStats);
 //getScoresAsync();
