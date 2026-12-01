@@ -1,80 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<title>Football Stats Tracker</title>
+    <title>Football Stats Tracker</title>
 
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-<link rel="stylesheet" href="styles.css">
-</head>
+  <body>
+    <div class="container">
+      <h1>World Cup Final</h1>
 
-<body>
+      <p id="status-message"></p>
 
-<div class="container">
+      <div class="teams">
+        <!-- Argentina Card -->
+        <div class="flip-card" id="Argentina">
+          <div class="flip-card-inner">
+            <!-- Front -->
+            <div class="flip-card-front">
+              <div class="flag">🇦🇷</div>
+              <h2>Argentina</h2>
 
-<h1>World Cup Final</h1>
+              <p id="Argentina-score"></p>
 
-<p id="status-message"></p>
+            <div id="Argentina-stats"></div>
 
-<div class="teams">
+              <span class="click-info">Click for details</span>
+            </div>
 
-    <div class="flip-card" id="Argentina">
-        <div class="flip-card-inner">
+            <!-- Back -->
+            <div class="flip-card-back">
+              <h2>Argentina 🇦🇷</h2>
 
-         <div class="flip-card-front">
-       
+              <div class="Match-events">
+                <p>🟨 Lisandro Martinez 41'</p>
+                <p>🟨 Leandro Paredes 52'</p>
+                <p>🟨 Enzo Fernandez 82'</p>
+                <p>🟥 Enzo Fernandez 90+3'</p>
+                <p>🟨 Alexis Mac Allister 111'</p>
+              </div>
 
-        <div class="flag">🇦🇷</div>
-        <h2> Argentina</h2>
-        <p id="Argentina-score"></p>
-        <span class="click-info"> Click for details</span>
-    </div>
-    <div class="flip-card-back">
-        <h2 Argentina ></h2>
-        <div class="Match-events"></div>
-        <p>🟨 Lisandro Martinez 41'</p>
-        <p>🟨 Leandro Parades 52'</p>
-        <p>🟨 Enzo Fernandez 82'</p>
-        <p>🧧Enzo Fernandez 90+3'</p>
-        <p>🟨 Alexis Mac Allister 111'</p>
-        <p>🏆 World champions x3</p>
-        <span class="click-inf0">click to return</span>
+              <p>🏆 World Champions x3</p>
+
+              <span class="click-info">Click to return</span>
+            </div>
+          </div>
         </div>
-    </div>
-</div>
 
-<div class="vs">VS</div>
- <div class="flip-card" id="Spain">
-        <div class="flip-card-inner">
+        <div class="vs">VS</div>
 
-         <div class="flip-card-front">
-       
+        <!-- Spain Card -->
+        <div class="flip-card" id="Spain">
+          <div class="flip-card-inner">
+            <!-- Front -->
+            <div class="flip-card-front">
+              <div class="flag">🇪🇸</div>
+              <h2>Spain</h2>
 
-        <div class="flag">ES</div>
-        <h2> Spain</h2>
-        <p id="Spain-score"></p>
+              <p id="Spain-score"></p>
+              <div id="Argentina-stats"></div>
 
-       
-        <span class="click-info"> Click for details</span>
-    </div>
-    <div class="flip-card-back">
-        <h2 Spain ></h2>
-         <div class="Match-events">
-            <p> ⚽ Ferran Torres at 106' </p>
-            <p> 🎯 Assist: Nico Williams </p>
+              <span class="click-info">Click for details</span>
+            </div>
+
+            <!-- Back -->
+            <div class="flip-card-back">
+              <h2>Spain 🇪🇸</h2>
+
+              <div class="Match-events">
+                <p>⚽ Ferran Torres 106'</p>
+                <p>🎯 Assist: Nico Williams</p>
+              </div>
+
+              <p>🏆 World Champions x1</p>
+
+              <span class="click-info">Click to return</span>
+            </div>
+          </div>
         </div>
-        <p> World champions x2</p>
-        <span class="click-inf0">click to return</span>
-        </div>
+      </div>
     </div>
-</div>
 
-
-<script src="scripts.js"></script>
-
-<s
-
-</body>
+    <script src="scripts.js"></script>
+  </body>
 </html>
